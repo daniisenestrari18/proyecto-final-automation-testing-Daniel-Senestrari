@@ -1,4 +1,4 @@
-# Proyecto Integrador de Automatización - Talento Tech - Matías Sixto(ENTREGA FINAL)
+# Proyecto Integrador de Automatización - Talento Tech -Senestrari Daniel(ENTREGA FINAL)
 
 Automatización de UI + API utilizando __Python__, __Selenium__, __Pytest__ y __GitHub Actions__.
 
